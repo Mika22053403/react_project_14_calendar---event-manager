@@ -1,0 +1,63 @@
+.eventCard {
+  margin-top: 4px;
+  padding: 6px;
+  border-radius: 6px;
+  color: white;
+  cursor: grab;
+  user-select: none;
+  transition: 0.2s;
+
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.eventCard:hover {
+  opacity: 0.92;
+  transform: scale(1.02);
+}
+
+.eventCard:active {
+  cursor: grabbing;
+}
+
+.eventCard:focus {
+  outline: 2px solid black;
+}
+
+.time {
+  font-size: 10px;
+  font-weight: bold;
+}
+
+.title {
+  font-size: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.repeat {
+  margin-left: 6px;
+  flex-shrink: 0;
+}
+
+@media (max-width:768px) {
+
+.eventCard{
+padding:4px;
+}
+
+.time{
+font-size:9px;
+}
+
+.title{
+font-size:11px;
+}
+
+}

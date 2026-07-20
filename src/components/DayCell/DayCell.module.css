@@ -1,0 +1,66 @@
+.dayCell {
+  min-height: 120px;
+  border: 1px solid #dcdcdc;
+  padding: 6px;
+  background: white;
+  cursor: pointer;
+  transition: 0.2s;
+  display: flex;
+  flex-direction: column;
+}
+
+.dayCell:hover {
+  background: #f5f7ff;
+}
+
+.header {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 6px;
+}
+
+.date {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.events {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+}
+
+.today {
+  border: 2px solid royalblue;
+}
+
+.outside {
+  background: #fafafa;
+  color: #999;
+}
+
+.empty {
+  font-size: 11px;
+  color: #999;
+  font-style: italic;
+}
+
+.dayCell:focus {
+  outline: 2px solid royalblue;
+}
+
+@media (max-width: 768px) {
+  .dayCell {
+    min-height: 80px;
+    padding: 4px;
+  }
+
+  .date {
+    font-size: 12px;
+  }
+
+  .empty {
+    font-size: 10px;
+  }
+}

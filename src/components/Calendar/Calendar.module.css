@@ -1,0 +1,63 @@
+.calendar {
+  margin-top: 30px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.header h2 {
+  flex: 1;
+}
+
+.header button {
+  padding: 8px 14px;
+  cursor: pointer;
+}
+
+.today {
+  margin-left: auto;
+}
+
+.weekdays {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  text-align: center;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+}
+
+@media (max-width:768px){
+
+.header{
+flex-wrap:wrap;
+}
+
+.today{
+margin-left:0;
+width:100%;
+}
+
+.grid{
+font-size:14px;
+}
+
+}
+.viewButtons {
+  display: flex;
+  gap: 8px;
+  margin-left: auto;
+}
+
+.active {
+  background: royalblue;
+  color: white;
+}
